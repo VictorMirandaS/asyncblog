@@ -4,7 +4,7 @@ from django.http import HttpResponse
 
 async def timer_view(request):
     start = time.time()
-    await asyncio.sleep(2)
+    await asyncio.sleep(3)
     end = time.time()
     elapsed = round(end - start, 2)
     return HttpResponse(f"Contador de tempo: {elapsed} segundos")
